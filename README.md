@@ -20,15 +20,21 @@ Readers prepare the data, fit a logistic regression baseline, train a neural net
 ```text
 root directory
 |-- data
-|   |-- processed
-|   |   |-- preprocessor.joblib
-|   |   |-- test.csv
-|   |   |-- train.csv
-|   |   |-- val.csv
 |   |-- raw
 |   |   |-- jobs-data.csv
+|   |-- processed
+|   |   |-- train.csv              # 70% of data used for model fitting
+|   |   |-- val.csv                # 15% of data used to compare tuning runs
+|   |   |-- test.csv               # 15% of data used for test runs
+|   |   |-- preprocessor.joblib    # one-hot encoder and scaler fit on training rows
+|   |-- results
+|   |   |-- test_results.csv
+|   |   |-- tuning_results.csv
 |-- img
-|   |-- fig-workflow.png
+|   |-- fig-dropout-comparison.png    # comparison of two fixes of overfitting
+|   |-- fig-early-stopping-fix.png    # effect of early stopping on validation performance
+|   |-- fig-overfitting-demo-v1.png   # training vs. validation performance
+|   |-- fig-workflow.png              # neural network workflow visualization
 |-- scripts
 |   |-- model.py
 |   |-- evaluation.py
