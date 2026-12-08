@@ -34,4 +34,4 @@ results = pd.DataFrame([evaluate(y_test, probs), evaluate(y_test, guess)],
                        index=['neural network', 'always guess 0.5'])
 print(results)
 print_confusion(y_test, probs)
-results.to_csv('scripts/test_results.csv')
+results.to_csv('data/results/test_results.csv')

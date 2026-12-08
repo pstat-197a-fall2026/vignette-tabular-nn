@@ -41,6 +41,6 @@ for hidden, dropout, lr, l2 in product(hidden_options, dropout_options, lr_optio
     print(row)
 
 results = pd.DataFrame(results).sort_values('log_loss')
-results.to_csv('scripts/tuning_results.csv', index=False)
+results.to_csv('data/results/tuning_results.csv', index=False)
 print(results.head().to_string(index=False))
 print(results[['accuracy', 'roc_auc', 'log_loss']].describe())

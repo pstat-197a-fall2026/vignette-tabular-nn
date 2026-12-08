@@ -36,6 +36,7 @@ root directory
 |   |-- fig-overfitting-demo-v1.png   # training vs. validation performance
 |   |-- fig-workflow.png              # neural network workflow visualization
 |-- scripts
+|   |-- drafts                     # early scratch work from team members
 |   |-- model.py
 |   |-- evaluation.py
 |   |-- test_run.py
